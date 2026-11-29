@@ -86,9 +86,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-c2b08e7e9e4d0725d7c99c9a799ba6e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-bf9af7ed1abd681d20bd7075a0185677.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-c1bb75e38cc3391e133110a84ca22340.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-bf9af7ed1abd681d20bd7075a0185677.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-86cc3c2e942438f005250186e587ccae.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-ec02dee7729127521d011a60bd96193d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-86cc3c2e942438f005250186e587ccae.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -540,8 +540,8 @@ H_{\textrm{sb}}   &amp;=(a+a^\dagger)\sum_{k}g_{k}(b_k + b_k^{\dagger}).
 <pre>Checking the importance value for each ADOs...[DONE]
 Preparing HEOM Liouvillian sparsity structure...
 
-<span class="ansi-green-fg">[M_Boson]   2%|▌                          |  ETA: 0:00:24 ( 0.26  s/it)</span>
-<span class="ansi-green-fg">[M_Boson] 100%|███████████████████████████| Time: 0:00:00 ( 6.51 ms/it)</span>
+<span class="ansi-green-fg">[M_Boson]   2%|▌                          |  ETA: 0:00:25 ( 0.26  s/it)</span>
+<span class="ansi-green-fg">[M_Boson] 100%|███████████████████████████| Time: 0:00:00 ( 6.96 ms/it)</span>
 [DONE]
 Combining terms...[DONE]
 Evaluating lazy operations...[DONE]
@@ -564,17 +564,17 @@ MatrixOperator(3492 × 3492)</code></pre>
 <span id="cb8-2"><a href="#cb8-2" aria-label="2"></a>sol_H <span class="op">=</span> <span class="fu">HEOMsolve</span>(M_Heom, ψ<span class="fl">0</span>, t_list; e_ops <span class="op">=</span> [σz, a<span class="op">'</span> <span class="op">*</span> a])</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <div class="ansi-escaped-output">
-<pre><span class="ansi-green-fg">[HEOMsolve (ODE)]   0%|▏                  |  ETA: 0:08:48 ( 1.06  s/it)</span>
-<span class="ansi-green-fg">[HEOMsolve (ODE)]  11%|██▏                |  ETA: 0:00:18 (39.55 ms/it)</span>
-<span class="ansi-green-fg">[HEOMsolve (ODE)]  22%|████▏              |  ETA: 0:00:08 (21.05 ms/it)</span>
-<span class="ansi-green-fg">[HEOMsolve (ODE)]  33%|██████▎            |  ETA: 0:00:05 (14.74 ms/it)</span>
-<span class="ansi-green-fg">[HEOMsolve (ODE)]  44%|████████▎          |  ETA: 0:00:03 (11.55 ms/it)</span>
-<span class="ansi-green-fg">[HEOMsolve (ODE)]  54%|██████████▍        |  ETA: 0:00:02 ( 9.63 ms/it)</span>
-<span class="ansi-green-fg">[HEOMsolve (ODE)]  65%|████████████▍      |  ETA: 0:00:01 ( 8.34 ms/it)</span>
-<span class="ansi-green-fg">[HEOMsolve (ODE)]  76%|██████████████▍    |  ETA: 0:00:01 ( 7.42 ms/it)</span>
-<span class="ansi-green-fg">[HEOMsolve (ODE)]  87%|████████████████▌  |  ETA: 0:00:00 ( 6.73 ms/it)</span>
-<span class="ansi-green-fg">[HEOMsolve (ODE)]  97%|██████████████████▌|  ETA: 0:00:00 ( 6.19 ms/it)</span>
-<span class="ansi-green-fg">[HEOMsolve (ODE)] 100%|███████████████████| Time: 0:00:03 ( 6.08 ms/it)</span>
+<pre><span class="ansi-green-fg">[HEOMsolve (ODE)]   0%|▏                  |  ETA: 0:08:58 ( 1.08  s/it)</span>
+<span class="ansi-green-fg">[HEOMsolve (ODE)]  11%|██                 |  ETA: 0:00:19 (42.58 ms/it)</span>
+<span class="ansi-green-fg">[HEOMsolve (ODE)]  21%|███▉               |  ETA: 0:00:09 (22.88 ms/it)</span>
+<span class="ansi-green-fg">[HEOMsolve (ODE)]  31%|█████▉             |  ETA: 0:00:06 (15.97 ms/it)</span>
+<span class="ansi-green-fg">[HEOMsolve (ODE)]  41%|███████▊           |  ETA: 0:00:04 (12.55 ms/it)</span>
+<span class="ansi-green-fg">[HEOMsolve (ODE)]  51%|█████████▋         |  ETA: 0:00:03 (10.44 ms/it)</span>
+<span class="ansi-green-fg">[HEOMsolve (ODE)]  61%|███████████▋       |  ETA: 0:00:02 ( 9.03 ms/it)</span>
+<span class="ansi-green-fg">[HEOMsolve (ODE)]  71%|█████████████▌     |  ETA: 0:00:01 ( 8.03 ms/it)</span>
+<span class="ansi-green-fg">[HEOMsolve (ODE)]  81%|███████████████▌   |  ETA: 0:00:01 ( 7.27 ms/it)</span>
+<span class="ansi-green-fg">[HEOMsolve (ODE)]  92%|█████████████████▍ |  ETA: 0:00:00 ( 6.69 ms/it)</span>
+<span class="ansi-green-fg">[HEOMsolve (ODE)] 100%|███████████████████| Time: 0:00:03 ( 6.29 ms/it)</span>
 </pre>
 </div>
 </div>
@@ -657,32 +657,32 @@ reltol = 1.0e-6</code></pre>
 <span id="cb17-9"><a href="#cb17-9" aria-label="9"></a>fig</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <div class="ansi-escaped-output">
-<pre><span class="ansi-green-fg">[PowerSpectrum]   1%|▎                    |  ETA: 0:00:29 ( 0.15  s/it)</span>
-<span class="ansi-green-fg">[PowerSpectrum]   1%|▍                    |  ETA: 0:00:29 ( 0.15  s/it)</span>
+<pre><span class="ansi-green-fg">[PowerSpectrum]   1%|▎                    |  ETA: 0:00:29 ( 0.14  s/it)</span>
+<span class="ansi-green-fg">[PowerSpectrum]   1%|▍                    |  ETA: 0:00:28 ( 0.14  s/it)</span>
 <span class="ansi-green-fg">[PowerSpectrum]   2%|▍                    |  ETA: 0:00:28 ( 0.14  s/it)</span>
-<span class="ansi-green-fg">[PowerSpectrum]   2%|▌                    |  ETA: 0:00:33 ( 0.17  s/it)</span>
-<span class="ansi-green-fg">[PowerSpectrum]   3%|▋                    |  ETA: 0:00:32 ( 0.16  s/it)</span>
-<span class="ansi-green-fg">[PowerSpectrum]   3%|▊                    |  ETA: 0:00:31 ( 0.16  s/it)</span>
-<span class="ansi-green-fg">[PowerSpectrum]   4%|▉                    |  ETA: 0:00:30 ( 0.16  s/it)</span>
-<span class="ansi-green-fg">[PowerSpectrum]   4%|█                    |  ETA: 0:00:30 ( 0.15  s/it)</span>
-<span class="ansi-green-fg">[PowerSpectrum]   5%|█                    |  ETA: 0:00:29 ( 0.15  s/it)</span>
-<span class="ansi-green-fg">[PowerSpectrum]   5%|█▏                   |  ETA: 0:00:29 ( 0.15  s/it)</span>
-<span class="ansi-green-fg">[PowerSpectrum]   6%|█▎                   |  ETA: 0:00:28 ( 0.15  s/it)</span>
-<span class="ansi-green-fg">[PowerSpectrum]   6%|█▍                   |  ETA: 0:00:28 ( 0.15  s/it)</span>
-<span class="ansi-green-fg">[PowerSpectrum]   7%|█▌                   |  ETA: 0:00:27 ( 0.15  s/it)</span>
-<span class="ansi-green-fg">[PowerSpectrum]   7%|█▋                   |  ETA: 0:00:27 ( 0.15  s/it)</span>
-<span class="ansi-green-fg">[PowerSpectrum]   8%|█▋                   |  ETA: 0:00:27 ( 0.15  s/it)</span>
-<span class="ansi-green-fg">[PowerSpectrum]   8%|█▊                   |  ETA: 0:00:27 ( 0.14  s/it)</span>
-<span class="ansi-green-fg">[PowerSpectrum]   9%|█▉                   |  ETA: 0:00:26 ( 0.14  s/it)</span>
-<span class="ansi-green-fg">[PowerSpectrum]   9%|██                   |  ETA: 0:00:26 ( 0.14  s/it)</span>
-<span class="ansi-green-fg">[PowerSpectrum]  10%|██▏                  |  ETA: 0:00:26 ( 0.14  s/it)</span>
-<span class="ansi-green-fg">[PowerSpectrum]  10%|██▎                  |  ETA: 0:00:26 ( 0.14  s/it)</span>
-<span class="ansi-green-fg">[PowerSpectrum]  11%|██▎                  |  ETA: 0:00:26 ( 0.14  s/it)</span>
-<span class="ansi-green-fg">[PowerSpectrum]  11%|██▍                  |  ETA: 0:00:25 ( 0.14  s/it)</span>
-<span class="ansi-green-fg">[PowerSpectrum]  12%|██▌                  |  ETA: 0:00:25 ( 0.14  s/it)</span>
-<span class="ansi-green-fg">[PowerSpectrum]  12%|██▋                  |  ETA: 0:00:25 ( 0.14  s/it)</span>
-<span class="ansi-green-fg">[PowerSpectrum]  13%|██▊                  |  ETA: 0:00:25 ( 0.14  s/it)</span>
-<span class="ansi-green-fg">[PowerSpectrum]  13%|██▉                  |  ETA: 0:00:25 ( 0.14  s/it)</span>
+<span class="ansi-green-fg">[PowerSpectrum]   2%|▌                    |  ETA: 0:00:28 ( 0.14  s/it)</span>
+<span class="ansi-green-fg">[PowerSpectrum]   3%|▋                    |  ETA: 0:00:27 ( 0.14  s/it)</span>
+<span class="ansi-green-fg">[PowerSpectrum]   3%|▊                    |  ETA: 0:00:27 ( 0.14  s/it)</span>
+<span class="ansi-green-fg">[PowerSpectrum]   4%|▉                    |  ETA: 0:00:27 ( 0.14  s/it)</span>
+<span class="ansi-green-fg">[PowerSpectrum]   4%|█                    |  ETA: 0:00:27 ( 0.14  s/it)</span>
+<span class="ansi-green-fg">[PowerSpectrum]   5%|█                    |  ETA: 0:00:26 ( 0.14  s/it)</span>
+<span class="ansi-green-fg">[PowerSpectrum]   5%|█▏                   |  ETA: 0:00:26 ( 0.14  s/it)</span>
+<span class="ansi-green-fg">[PowerSpectrum]   6%|█▎                   |  ETA: 0:00:26 ( 0.14  s/it)</span>
+<span class="ansi-green-fg">[PowerSpectrum]   6%|█▍                   |  ETA: 0:00:26 ( 0.14  s/it)</span>
+<span class="ansi-green-fg">[PowerSpectrum]   7%|█▌                   |  ETA: 0:00:26 ( 0.14  s/it)</span>
+<span class="ansi-green-fg">[PowerSpectrum]   7%|█▋                   |  ETA: 0:00:25 ( 0.14  s/it)</span>
+<span class="ansi-green-fg">[PowerSpectrum]   8%|█▋                   |  ETA: 0:00:25 ( 0.14  s/it)</span>
+<span class="ansi-green-fg">[PowerSpectrum]   8%|█▊                   |  ETA: 0:00:25 ( 0.14  s/it)</span>
+<span class="ansi-green-fg">[PowerSpectrum]   9%|█▉                   |  ETA: 0:00:25 ( 0.14  s/it)</span>
+<span class="ansi-green-fg">[PowerSpectrum]   9%|██                   |  ETA: 0:00:25 ( 0.14  s/it)</span>
+<span class="ansi-green-fg">[PowerSpectrum]  10%|██▏                  |  ETA: 0:00:25 ( 0.14  s/it)</span>
+<span class="ansi-green-fg">[PowerSpectrum]  10%|██▎                  |  ETA: 0:00:24 ( 0.14  s/it)</span>
+<span class="ansi-green-fg">[PowerSpectrum]  11%|██▎                  |  ETA: 0:00:24 ( 0.14  s/it)</span>
+<span class="ansi-green-fg">[PowerSpectrum]  11%|██▍                  |  ETA: 0:00:24 ( 0.14  s/it)</span>
+<span class="ansi-green-fg">[PowerSpectrum]  12%|██▌                  |  ETA: 0:00:24 ( 0.14  s/it)</span>
+<span class="ansi-green-fg">[PowerSpectrum]  12%|██▋                  |  ETA: 0:00:24 ( 0.14  s/it)</span>
+<span class="ansi-green-fg">[PowerSpectrum]  13%|██▊                  |  ETA: 0:00:24 ( 0.14  s/it)</span>
+<span class="ansi-green-fg">[PowerSpectrum]  13%|██▉                  |  ETA: 0:00:24 ( 0.14  s/it)</span>
 <span class="ansi-green-fg">[PowerSpectrum]  14%|██▉                  |  ETA: 0:00:24 ( 0.14  s/it)</span>
 <span class="ansi-green-fg">[PowerSpectrum]  14%|███                  |  ETA: 0:00:24 ( 0.14  s/it)</span>
 <span class="ansi-green-fg">[PowerSpectrum]  15%|███▏                 |  ETA: 0:00:24 ( 0.14  s/it)</span>
@@ -697,7 +697,7 @@ reltol = 1.0e-6</code></pre>
 <span class="ansi-green-fg">[PowerSpectrum]  19%|████▏                |  ETA: 0:00:23 ( 0.14  s/it)</span>
 <span class="ansi-green-fg">[PowerSpectrum]  20%|████▏                |  ETA: 0:00:23 ( 0.14  s/it)</span>
 <span class="ansi-green-fg">[PowerSpectrum]  20%|████▎                |  ETA: 0:00:23 ( 0.14  s/it)</span>
-<span class="ansi-green-fg">[PowerSpectrum]  21%|████▍                |  ETA: 0:00:22 ( 0.14  s/it)</span>
+<span class="ansi-green-fg">[PowerSpectrum]  21%|████▍                |  ETA: 0:00:23 ( 0.14  s/it)</span>
 <span class="ansi-green-fg">[PowerSpectrum]  21%|████▌                |  ETA: 0:00:22 ( 0.14  s/it)</span>
 <span class="ansi-green-fg">[PowerSpectrum]  22%|████▋                |  ETA: 0:00:22 ( 0.14  s/it)</span>
 <span class="ansi-green-fg">[PowerSpectrum]  22%|████▊                |  ETA: 0:00:22 ( 0.14  s/it)</span>
@@ -707,10 +707,10 @@ reltol = 1.0e-6</code></pre>
 <span class="ansi-green-fg">[PowerSpectrum]  24%|█████▏               |  ETA: 0:00:22 ( 0.14  s/it)</span>
 <span class="ansi-green-fg">[PowerSpectrum]  25%|█████▎               |  ETA: 0:00:22 ( 0.14  s/it)</span>
 <span class="ansi-green-fg">[PowerSpectrum]  25%|█████▍               |  ETA: 0:00:22 ( 0.14  s/it)</span>
-<span class="ansi-green-fg">[PowerSpectrum]  26%|█████▍               |  ETA: 0:00:21 ( 0.14  s/it)</span>
-<span class="ansi-green-fg">[PowerSpectrum]  26%|█████▌               |  ETA: 0:00:21 ( 0.14  s/it)</span>
-<span class="ansi-green-fg">[PowerSpectrum]  27%|█████▋               |  ETA: 0:00:21 ( 0.14  s/it)</span>
-<span class="ansi-green-fg">[PowerSpectrum]  27%|█████▊               |  ETA: 0:00:22 ( 0.15  s/it)</span>
+<span class="ansi-green-fg">[PowerSpectrum]  26%|█████▍               |  ETA: 0:00:22 ( 0.15  s/it)</span>
+<span class="ansi-green-fg">[PowerSpectrum]  26%|█████▌               |  ETA: 0:00:22 ( 0.15  s/it)</span>
+<span class="ansi-green-fg">[PowerSpectrum]  27%|█████▋               |  ETA: 0:00:21 ( 0.15  s/it)</span>
+<span class="ansi-green-fg">[PowerSpectrum]  27%|█████▊               |  ETA: 0:00:21 ( 0.15  s/it)</span>
 <span class="ansi-green-fg">[PowerSpectrum]  28%|█████▉               |  ETA: 0:00:21 ( 0.15  s/it)</span>
 <span class="ansi-green-fg">[PowerSpectrum]  28%|██████               |  ETA: 0:00:21 ( 0.15  s/it)</span>
 <span class="ansi-green-fg">[PowerSpectrum]  29%|██████               |  ETA: 0:00:21 ( 0.15  s/it)</span>
@@ -722,10 +722,10 @@ reltol = 1.0e-6</code></pre>
 <span class="ansi-green-fg">[PowerSpectrum]  32%|██████▋              |  ETA: 0:00:21 ( 0.15  s/it)</span>
 <span class="ansi-green-fg">[PowerSpectrum]  32%|██████▊              |  ETA: 0:00:21 ( 0.15  s/it)</span>
 <span class="ansi-green-fg">[PowerSpectrum]  33%|██████▉              |  ETA: 0:00:21 ( 0.15  s/it)</span>
-<span class="ansi-green-fg">[PowerSpectrum]  33%|███████              |  ETA: 0:00:20 ( 0.15  s/it)</span>
-<span class="ansi-green-fg">[PowerSpectrum]  34%|███████▏             |  ETA: 0:00:20 ( 0.15  s/it)</span>
-<span class="ansi-green-fg">[PowerSpectrum]  34%|███████▎             |  ETA: 0:00:20 ( 0.15  s/it)</span>
-<span class="ansi-green-fg">[PowerSpectrum]  35%|███████▍             |  ETA: 0:00:20 ( 0.15  s/it)</span>
+<span class="ansi-green-fg">[PowerSpectrum]  33%|███████              |  ETA: 0:00:21 ( 0.16  s/it)</span>
+<span class="ansi-green-fg">[PowerSpectrum]  34%|███████▏             |  ETA: 0:00:21 ( 0.16  s/it)</span>
+<span class="ansi-green-fg">[PowerSpectrum]  34%|███████▎             |  ETA: 0:00:21 ( 0.16  s/it)</span>
+<span class="ansi-green-fg">[PowerSpectrum]  35%|███████▍             |  ETA: 0:00:21 ( 0.16  s/it)</span>
 <span class="ansi-green-fg">[PowerSpectrum]  35%|███████▍             |  ETA: 0:00:20 ( 0.16  s/it)</span>
 <span class="ansi-green-fg">[PowerSpectrum]  36%|███████▌             |  ETA: 0:00:20 ( 0.16  s/it)</span>
 <span class="ansi-green-fg">[PowerSpectrum]  36%|███████▋             |  ETA: 0:00:20 ( 0.16  s/it)</span>
@@ -743,16 +743,16 @@ reltol = 1.0e-6</code></pre>
 <span class="ansi-green-fg">[PowerSpectrum]  42%|████████▉            |  ETA: 0:00:20 ( 0.17  s/it)</span>
 <span class="ansi-green-fg">[PowerSpectrum]  43%|█████████            |  ETA: 0:00:20 ( 0.17  s/it)</span>
 <span class="ansi-green-fg">[PowerSpectrum]  43%|█████████▏           |  ETA: 0:00:20 ( 0.17  s/it)</span>
-<span class="ansi-green-fg">[PowerSpectrum]  44%|█████████▎           |  ETA: 0:00:20 ( 0.17  s/it)</span>
-<span class="ansi-green-fg">[PowerSpectrum]  44%|█████████▎           |  ETA: 0:00:20 ( 0.17  s/it)</span>
+<span class="ansi-green-fg">[PowerSpectrum]  44%|█████████▎           |  ETA: 0:00:20 ( 0.18  s/it)</span>
+<span class="ansi-green-fg">[PowerSpectrum]  44%|█████████▎           |  ETA: 0:00:20 ( 0.18  s/it)</span>
 <span class="ansi-green-fg">[PowerSpectrum]  45%|█████████▍           |  ETA: 0:00:20 ( 0.18  s/it)</span>
-<span class="ansi-green-fg">[PowerSpectrum]  45%|█████████▌           |  ETA: 0:00:19 ( 0.18  s/it)</span>
-<span class="ansi-green-fg">[PowerSpectrum]  46%|█████████▋           |  ETA: 0:00:19 ( 0.18  s/it)</span>
-<span class="ansi-green-fg">[PowerSpectrum]  46%|█████████▊           |  ETA: 0:00:19 ( 0.18  s/it)</span>
-<span class="ansi-green-fg">[PowerSpectrum]  47%|█████████▉           |  ETA: 0:00:19 ( 0.18  s/it)</span>
-<span class="ansi-green-fg">[PowerSpectrum]  47%|█████████▉           |  ETA: 0:00:19 ( 0.18  s/it)</span>
-<span class="ansi-green-fg">[PowerSpectrum]  48%|██████████           |  ETA: 0:00:19 ( 0.18  s/it)</span>
-<span class="ansi-green-fg">[PowerSpectrum]  48%|██████████▏          |  ETA: 0:00:19 ( 0.18  s/it)</span>
+<span class="ansi-green-fg">[PowerSpectrum]  45%|█████████▌           |  ETA: 0:00:20 ( 0.18  s/it)</span>
+<span class="ansi-green-fg">[PowerSpectrum]  46%|█████████▋           |  ETA: 0:00:20 ( 0.18  s/it)</span>
+<span class="ansi-green-fg">[PowerSpectrum]  46%|█████████▊           |  ETA: 0:00:20 ( 0.18  s/it)</span>
+<span class="ansi-green-fg">[PowerSpectrum]  47%|█████████▉           |  ETA: 0:00:20 ( 0.18  s/it)</span>
+<span class="ansi-green-fg">[PowerSpectrum]  47%|█████████▉           |  ETA: 0:00:20 ( 0.18  s/it)</span>
+<span class="ansi-green-fg">[PowerSpectrum]  48%|██████████           |  ETA: 0:00:19 ( 0.19  s/it)</span>
+<span class="ansi-green-fg">[PowerSpectrum]  48%|██████████▏          |  ETA: 0:00:19 ( 0.19  s/it)</span>
 <span class="ansi-green-fg">[PowerSpectrum]  49%|██████████▎          |  ETA: 0:00:19 ( 0.19  s/it)</span>
 <span class="ansi-green-fg">[PowerSpectrum]  49%|██████████▍          |  ETA: 0:00:19 ( 0.19  s/it)</span>
 <span class="ansi-green-fg">[PowerSpectrum]  50%|██████████▌          |  ETA: 0:00:19 ( 0.19  s/it)</span>
@@ -760,88 +760,90 @@ reltol = 1.0e-6</code></pre>
 <span class="ansi-green-fg">[PowerSpectrum]  51%|██████████▋          |  ETA: 0:00:19 ( 0.19  s/it)</span>
 <span class="ansi-green-fg">[PowerSpectrum]  51%|██████████▊          |  ETA: 0:00:19 ( 0.19  s/it)</span>
 <span class="ansi-green-fg">[PowerSpectrum]  52%|██████████▉          |  ETA: 0:00:19 ( 0.19  s/it)</span>
-<span class="ansi-green-fg">[PowerSpectrum]  52%|███████████          |  ETA: 0:00:18 ( 0.19  s/it)</span>
-<span class="ansi-green-fg">[PowerSpectrum]  53%|███████████▏         |  ETA: 0:00:18 ( 0.19  s/it)</span>
-<span class="ansi-green-fg">[PowerSpectrum]  53%|███████████▏         |  ETA: 0:00:18 ( 0.19  s/it)</span>
-<span class="ansi-green-fg">[PowerSpectrum]  54%|███████████▎         |  ETA: 0:00:18 ( 0.19  s/it)</span>
+<span class="ansi-green-fg">[PowerSpectrum]  52%|███████████          |  ETA: 0:00:19 ( 0.19  s/it)</span>
+<span class="ansi-green-fg">[PowerSpectrum]  53%|███████████▏         |  ETA: 0:00:19 ( 0.20  s/it)</span>
+<span class="ansi-green-fg">[PowerSpectrum]  53%|███████████▏         |  ETA: 0:00:18 ( 0.20  s/it)</span>
+<span class="ansi-green-fg">[PowerSpectrum]  54%|███████████▎         |  ETA: 0:00:18 ( 0.20  s/it)</span>
 <span class="ansi-green-fg">[PowerSpectrum]  54%|███████████▍         |  ETA: 0:00:18 ( 0.20  s/it)</span>
 <span class="ansi-green-fg">[PowerSpectrum]  55%|███████████▌         |  ETA: 0:00:18 ( 0.20  s/it)</span>
 <span class="ansi-green-fg">[PowerSpectrum]  55%|███████████▋         |  ETA: 0:00:18 ( 0.20  s/it)</span>
 <span class="ansi-green-fg">[PowerSpectrum]  56%|███████████▊         |  ETA: 0:00:18 ( 0.20  s/it)</span>
-<span class="ansi-green-fg">[PowerSpectrum]  56%|███████████▊         |  ETA: 0:00:17 ( 0.20  s/it)</span>
+<span class="ansi-green-fg">[PowerSpectrum]  56%|███████████▊         |  ETA: 0:00:18 ( 0.20  s/it)</span>
 <span class="ansi-green-fg">[PowerSpectrum]  57%|███████████▉         |  ETA: 0:00:17 ( 0.20  s/it)</span>
 <span class="ansi-green-fg">[PowerSpectrum]  57%|████████████         |  ETA: 0:00:17 ( 0.20  s/it)</span>
 <span class="ansi-green-fg">[PowerSpectrum]  58%|████████████▏        |  ETA: 0:00:17 ( 0.20  s/it)</span>
 <span class="ansi-green-fg">[PowerSpectrum]  58%|████████████▎        |  ETA: 0:00:17 ( 0.20  s/it)</span>
 <span class="ansi-green-fg">[PowerSpectrum]  59%|████████████▍        |  ETA: 0:00:17 ( 0.20  s/it)</span>
 <span class="ansi-green-fg">[PowerSpectrum]  59%|████████████▍        |  ETA: 0:00:17 ( 0.20  s/it)</span>
-<span class="ansi-green-fg">[PowerSpectrum]  60%|████████████▌        |  ETA: 0:00:16 ( 0.20  s/it)</span>
+<span class="ansi-green-fg">[PowerSpectrum]  60%|████████████▌        |  ETA: 0:00:17 ( 0.20  s/it)</span>
 <span class="ansi-green-fg">[PowerSpectrum]  60%|████████████▋        |  ETA: 0:00:16 ( 0.20  s/it)</span>
 <span class="ansi-green-fg">[PowerSpectrum]  61%|████████████▊        |  ETA: 0:00:16 ( 0.20  s/it)</span>
 <span class="ansi-green-fg">[PowerSpectrum]  61%|████████████▉        |  ETA: 0:00:16 ( 0.20  s/it)</span>
 <span class="ansi-green-fg">[PowerSpectrum]  62%|█████████████        |  ETA: 0:00:16 ( 0.20  s/it)</span>
-<span class="ansi-green-fg">[PowerSpectrum]  62%|█████████████        |  ETA: 0:00:15 ( 0.20  s/it)</span>
-<span class="ansi-green-fg">[PowerSpectrum]  63%|█████████████▏       |  ETA: 0:00:15 ( 0.20  s/it)</span>
-<span class="ansi-green-fg">[PowerSpectrum]  63%|█████████████▎       |  ETA: 0:00:15 ( 0.20  s/it)</span>
-<span class="ansi-green-fg">[PowerSpectrum]  64%|█████████████▍       |  ETA: 0:00:15 ( 0.20  s/it)</span>
-<span class="ansi-green-fg">[PowerSpectrum]  64%|█████████████▌       |  ETA: 0:00:15 ( 0.20  s/it)</span>
-<span class="ansi-green-fg">[PowerSpectrum]  65%|█████████████▋       |  ETA: 0:00:14 ( 0.20  s/it)</span>
-<span class="ansi-green-fg">[PowerSpectrum]  65%|█████████████▋       |  ETA: 0:00:14 ( 0.20  s/it)</span>
-<span class="ansi-green-fg">[PowerSpectrum]  66%|█████████████▊       |  ETA: 0:00:14 ( 0.20  s/it)</span>
-<span class="ansi-green-fg">[PowerSpectrum]  66%|█████████████▉       |  ETA: 0:00:14 ( 0.20  s/it)</span>
-<span class="ansi-green-fg">[PowerSpectrum]  67%|██████████████       |  ETA: 0:00:13 ( 0.20  s/it)</span>
-<span class="ansi-green-fg">[PowerSpectrum]  67%|██████████████▏      |  ETA: 0:00:13 ( 0.20  s/it)</span>
-<span class="ansi-green-fg">[PowerSpectrum]  68%|██████████████▎      |  ETA: 0:00:13 ( 0.20  s/it)</span>
-<span class="ansi-green-fg">[PowerSpectrum]  68%|██████████████▍      |  ETA: 0:00:13 ( 0.20  s/it)</span>
+<span class="ansi-green-fg">[PowerSpectrum]  62%|█████████████        |  ETA: 0:00:16 ( 0.21  s/it)</span>
+<span class="ansi-green-fg">[PowerSpectrum]  63%|█████████████▏       |  ETA: 0:00:15 ( 0.21  s/it)</span>
+<span class="ansi-green-fg">[PowerSpectrum]  63%|█████████████▎       |  ETA: 0:00:15 ( 0.21  s/it)</span>
+<span class="ansi-green-fg">[PowerSpectrum]  64%|█████████████▍       |  ETA: 0:00:15 ( 0.21  s/it)</span>
+<span class="ansi-green-fg">[PowerSpectrum]  64%|█████████████▌       |  ETA: 0:00:15 ( 0.21  s/it)</span>
+<span class="ansi-green-fg">[PowerSpectrum]  65%|█████████████▋       |  ETA: 0:00:15 ( 0.21  s/it)</span>
+<span class="ansi-green-fg">[PowerSpectrum]  65%|█████████████▋       |  ETA: 0:00:14 ( 0.21  s/it)</span>
+<span class="ansi-green-fg">[PowerSpectrum]  66%|█████████████▊       |  ETA: 0:00:14 ( 0.21  s/it)</span>
+<span class="ansi-green-fg">[PowerSpectrum]  66%|█████████████▉       |  ETA: 0:00:14 ( 0.21  s/it)</span>
+<span class="ansi-green-fg">[PowerSpectrum]  67%|██████████████       |  ETA: 0:00:14 ( 0.21  s/it)</span>
+<span class="ansi-green-fg">[PowerSpectrum]  67%|██████████████▏      |  ETA: 0:00:14 ( 0.21  s/it)</span>
+<span class="ansi-green-fg">[PowerSpectrum]  68%|██████████████▎      |  ETA: 0:00:13 ( 0.21  s/it)</span>
+<span class="ansi-green-fg">[PowerSpectrum]  68%|██████████████▍      |  ETA: 0:00:13 ( 0.21  s/it)</span>
 <span class="ansi-green-fg">[PowerSpectrum]  69%|██████████████▍      |  ETA: 0:00:13 ( 0.20  s/it)</span>
-<span class="ansi-green-fg">[PowerSpectrum]  69%|██████████████▌      |  ETA: 0:00:12 ( 0.20  s/it)</span>
+<span class="ansi-green-fg">[PowerSpectrum]  69%|██████████████▌      |  ETA: 0:00:13 ( 0.20  s/it)</span>
 <span class="ansi-green-fg">[PowerSpectrum]  70%|██████████████▋      |  ETA: 0:00:12 ( 0.20  s/it)</span>
 <span class="ansi-green-fg">[PowerSpectrum]  70%|██████████████▊      |  ETA: 0:00:12 ( 0.20  s/it)</span>
 <span class="ansi-green-fg">[PowerSpectrum]  71%|██████████████▉      |  ETA: 0:00:12 ( 0.20  s/it)</span>
-<span class="ansi-green-fg">[PowerSpectrum]  71%|███████████████      |  ETA: 0:00:11 ( 0.20  s/it)</span>
-<span class="ansi-green-fg">[PowerSpectrum]  72%|███████████████      |  ETA: 0:00:11 ( 0.20  s/it)</span>
+<span class="ansi-green-fg">[PowerSpectrum]  71%|███████████████      |  ETA: 0:00:12 ( 0.20  s/it)</span>
+<span class="ansi-green-fg">[PowerSpectrum]  72%|███████████████      |  ETA: 0:00:12 ( 0.20  s/it)</span>
 <span class="ansi-green-fg">[PowerSpectrum]  72%|███████████████▏     |  ETA: 0:00:11 ( 0.20  s/it)</span>
 <span class="ansi-green-fg">[PowerSpectrum]  73%|███████████████▎     |  ETA: 0:00:11 ( 0.20  s/it)</span>
 <span class="ansi-green-fg">[PowerSpectrum]  73%|███████████████▍     |  ETA: 0:00:11 ( 0.20  s/it)</span>
-<span class="ansi-green-fg">[PowerSpectrum]  74%|███████████████▌     |  ETA: 0:00:10 ( 0.20  s/it)</span>
+<span class="ansi-green-fg">[PowerSpectrum]  74%|███████████████▌     |  ETA: 0:00:11 ( 0.20  s/it)</span>
 <span class="ansi-green-fg">[PowerSpectrum]  74%|███████████████▋     |  ETA: 0:00:10 ( 0.20  s/it)</span>
-<span class="ansi-green-fg">[PowerSpectrum]  75%|███████████████▋     |  ETA: 0:00:10 ( 0.19  s/it)</span>
-<span class="ansi-green-fg">[PowerSpectrum]  75%|███████████████▊     |  ETA: 0:00:10 ( 0.19  s/it)</span>
-<span class="ansi-green-fg">[PowerSpectrum]  76%|███████████████▉     |  ETA: 0:00:10 ( 0.19  s/it)</span>
-<span class="ansi-green-fg">[PowerSpectrum]  76%|████████████████     |  ETA: 0:00:09 ( 0.19  s/it)</span>
-<span class="ansi-green-fg">[PowerSpectrum]  77%|████████████████▏    |  ETA: 0:00:09 ( 0.19  s/it)</span>
-<span class="ansi-green-fg">[PowerSpectrum]  77%|████████████████▎    |  ETA: 0:00:09 ( 0.19  s/it)</span>
-<span class="ansi-green-fg">[PowerSpectrum]  78%|████████████████▎    |  ETA: 0:00:09 ( 0.19  s/it)</span>
-<span class="ansi-green-fg">[PowerSpectrum]  78%|████████████████▍    |  ETA: 0:00:08 ( 0.19  s/it)</span>
-<span class="ansi-green-fg">[PowerSpectrum]  79%|████████████████▌    |  ETA: 0:00:08 ( 0.19  s/it)</span>
-<span class="ansi-green-fg">[PowerSpectrum]  79%|████████████████▋    |  ETA: 0:00:08 ( 0.19  s/it)</span>
-<span class="ansi-green-fg">[PowerSpectrum]  80%|████████████████▊    |  ETA: 0:00:08 ( 0.19  s/it)</span>
-<span class="ansi-green-fg">[PowerSpectrum]  80%|████████████████▉    |  ETA: 0:00:08 ( 0.19  s/it)</span>
-<span class="ansi-green-fg">[PowerSpectrum]  81%|████████████████▉    |  ETA: 0:00:07 ( 0.19  s/it)</span>
+<span class="ansi-green-fg">[PowerSpectrum]  75%|███████████████▋     |  ETA: 0:00:10 ( 0.20  s/it)</span>
+<span class="ansi-green-fg">[PowerSpectrum]  75%|███████████████▊     |  ETA: 0:00:10 ( 0.20  s/it)</span>
+<span class="ansi-green-fg">[PowerSpectrum]  76%|███████████████▉     |  ETA: 0:00:10 ( 0.20  s/it)</span>
+<span class="ansi-green-fg">[PowerSpectrum]  76%|████████████████     |  ETA: 0:00:10 ( 0.20  s/it)</span>
+<span class="ansi-green-fg">[PowerSpectrum]  77%|████████████████▏    |  ETA: 0:00:09 ( 0.20  s/it)</span>
+<span class="ansi-green-fg">[PowerSpectrum]  77%|████████████████▎    |  ETA: 0:00:09 ( 0.20  s/it)</span>
+<span class="ansi-green-fg">[PowerSpectrum]  78%|████████████████▎    |  ETA: 0:00:09 ( 0.20  s/it)</span>
+<span class="ansi-green-fg">[PowerSpectrum]  78%|████████████████▍    |  ETA: 0:00:09 ( 0.20  s/it)</span>
+<span class="ansi-green-fg">[PowerSpectrum]  79%|████████████████▌    |  ETA: 0:00:08 ( 0.20  s/it)</span>
+<span class="ansi-green-fg">[PowerSpectrum]  79%|████████████████▋    |  ETA: 0:00:08 ( 0.20  s/it)</span>
+<span class="ansi-green-fg">[PowerSpectrum]  80%|████████████████▊    |  ETA: 0:00:08 ( 0.20  s/it)</span>
+<span class="ansi-green-fg">[PowerSpectrum]  80%|████████████████▉    |  ETA: 0:00:08 ( 0.20  s/it)</span>
+<span class="ansi-green-fg">[PowerSpectrum]  81%|████████████████▉    |  ETA: 0:00:08 ( 0.19  s/it)</span>
 <span class="ansi-green-fg">[PowerSpectrum]  81%|█████████████████    |  ETA: 0:00:07 ( 0.19  s/it)</span>
 <span class="ansi-green-fg">[PowerSpectrum]  82%|█████████████████▏   |  ETA: 0:00:07 ( 0.19  s/it)</span>
 <span class="ansi-green-fg">[PowerSpectrum]  82%|█████████████████▎   |  ETA: 0:00:07 ( 0.19  s/it)</span>
 <span class="ansi-green-fg">[PowerSpectrum]  83%|█████████████████▍   |  ETA: 0:00:07 ( 0.19  s/it)</span>
-<span class="ansi-green-fg">[PowerSpectrum]  83%|█████████████████▌   |  ETA: 0:00:06 ( 0.19  s/it)</span>
+<span class="ansi-green-fg">[PowerSpectrum]  83%|█████████████████▌   |  ETA: 0:00:07 ( 0.19  s/it)</span>
 <span class="ansi-green-fg">[PowerSpectrum]  84%|█████████████████▌   |  ETA: 0:00:06 ( 0.19  s/it)</span>
 <span class="ansi-green-fg">[PowerSpectrum]  84%|█████████████████▋   |  ETA: 0:00:06 ( 0.19  s/it)</span>
 <span class="ansi-green-fg">[PowerSpectrum]  85%|█████████████████▊   |  ETA: 0:00:06 ( 0.19  s/it)</span>
 <span class="ansi-green-fg">[PowerSpectrum]  85%|█████████████████▉   |  ETA: 0:00:06 ( 0.19  s/it)</span>
-<span class="ansi-green-fg">[PowerSpectrum]  86%|██████████████████▏  |  ETA: 0:00:05 ( 0.18  s/it)</span>
-<span class="ansi-green-fg">[PowerSpectrum]  87%|██████████████████▎  |  ETA: 0:00:05 ( 0.18  s/it)</span>
-<span class="ansi-green-fg">[PowerSpectrum]  88%|██████████████████▌  |  ETA: 0:00:04 ( 0.18  s/it)</span>
-<span class="ansi-green-fg">[PowerSpectrum]  89%|██████████████████▊  |  ETA: 0:00:04 ( 0.18  s/it)</span>
-<span class="ansi-green-fg">[PowerSpectrum]  90%|██████████████████▉  |  ETA: 0:00:04 ( 0.18  s/it)</span>
+<span class="ansi-green-fg">[PowerSpectrum]  86%|██████████████████▏  |  ETA: 0:00:05 ( 0.19  s/it)</span>
+<span class="ansi-green-fg">[PowerSpectrum]  87%|██████████████████▎  |  ETA: 0:00:05 ( 0.19  s/it)</span>
+<span class="ansi-green-fg">[PowerSpectrum]  88%|██████████████████▌  |  ETA: 0:00:04 ( 0.19  s/it)</span>
+<span class="ansi-green-fg">[PowerSpectrum]  89%|██████████████████▊  |  ETA: 0:00:04 ( 0.19  s/it)</span>
+<span class="ansi-green-fg">[PowerSpectrum]  90%|██████████████████▉  |  ETA: 0:00:04 ( 0.19  s/it)</span>
+<span class="ansi-green-fg">[PowerSpectrum]  91%|███████████████████  |  ETA: 0:00:04 ( 0.18  s/it)</span>
 <span class="ansi-green-fg">[PowerSpectrum]  91%|███████████████████▏ |  ETA: 0:00:03 ( 0.18  s/it)</span>
+<span class="ansi-green-fg">[PowerSpectrum]  92%|███████████████████▎ |  ETA: 0:00:03 ( 0.18  s/it)</span>
 <span class="ansi-green-fg">[PowerSpectrum]  92%|███████████████████▍ |  ETA: 0:00:03 ( 0.18  s/it)</span>
-<span class="ansi-green-fg">[PowerSpectrum]  93%|███████████████████▌ |  ETA: 0:00:02 ( 0.18  s/it)</span>
+<span class="ansi-green-fg">[PowerSpectrum]  93%|███████████████████▌ |  ETA: 0:00:03 ( 0.18  s/it)</span>
 <span class="ansi-green-fg">[PowerSpectrum]  94%|███████████████████▊ |  ETA: 0:00:02 ( 0.18  s/it)</span>
 <span class="ansi-green-fg">[PowerSpectrum]  95%|████████████████████ |  ETA: 0:00:02 ( 0.18  s/it)</span>
 <span class="ansi-green-fg">[PowerSpectrum]  96%|████████████████████▏|  ETA: 0:00:01 ( 0.18  s/it)</span>
-<span class="ansi-green-fg">[PowerSpectrum]  97%|████████████████████▍|  ETA: 0:00:01 ( 0.17  s/it)</span>
-<span class="ansi-green-fg">[PowerSpectrum]  98%|████████████████████▋|  ETA: 0:00:01 ( 0.17  s/it)</span>
-<span class="ansi-green-fg">[PowerSpectrum]  99%|████████████████████▊|  ETA: 0:00:00 ( 0.17  s/it)</span>
-<span class="ansi-green-fg">[PowerSpectrum] 100%|█████████████████████| Time: 0:00:34 ( 0.17  s/it)</span>
+<span class="ansi-green-fg">[PowerSpectrum]  97%|████████████████████▍|  ETA: 0:00:01 ( 0.18  s/it)</span>
+<span class="ansi-green-fg">[PowerSpectrum]  98%|████████████████████▋|  ETA: 0:00:01 ( 0.18  s/it)</span>
+<span class="ansi-green-fg">[PowerSpectrum]  99%|████████████████████▊|  ETA: 0:00:00 ( 0.18  s/it)</span>
+<span class="ansi-green-fg">[PowerSpectrum] 100%|█████████████████████| Time: 0:00:35 ( 0.18  s/it)</span>
 </pre>
 </div>
 </div>
@@ -892,7 +894,7 @@ reltol = 1.0e-6</code></pre>
 <div class="ansi-escaped-output">
 <pre>Constructing Liouville-von Neumann superoperator...[DONE]
 
-<span class="ansi-green-fg">[HEOMsolve (ODE)] 100%|███████████████████| Time: 0:00:00 (72.16 μs/it)</span>
+<span class="ansi-green-fg">[HEOMsolve (ODE)] 100%|███████████████████| Time: 0:00:00 (72.28 μs/it)</span>
 Solving steady state for ADOs by linear-solve method...[DONE]
 </pre>
 </div>
@@ -934,7 +936,7 @@ Solving steady state for ADOs by linear-solve method...[DONE]
 <span id="cb20-9"><a href="#cb20-9" aria-label="9"></a>fig</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <div class="ansi-escaped-output">
-<pre><span class="ansi-green-fg">[PowerSpectrum] 100%|█████████████████████| Time: 0:00:00 ( 8.68 μs/it)</span>
+<pre><span class="ansi-green-fg">[PowerSpectrum] 100%|█████████████████████| Time: 0:00:00 ( 8.29 μs/it)</span>
 </pre>
 </div>
 </div>

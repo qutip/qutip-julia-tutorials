@@ -447,13 +447,13 @@ window.Quarto = {
 <span id="cb2-4"><a href="#cb2-4" aria-label="4"></a>gs <span class="op">=</span> <span class="fu">rand</span>(N<span class="op">-</span><span class="fl">1</span>) <span class="co"># use rand function for the random interaction strengths</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-display" data-execution_count="1">
 <pre><code>7-element Vector{Float64}:
- 0.1649547473751648
- 0.1789184126460175
- 0.9255911474560852
- 0.24608105136566427
- 0.02405906752508158
- 0.327428178177367
- 0.40291846707667134</code></pre>
+ 0.6777456919044987
+ 0.21164348454237625
+ 0.8408580735158905
+ 0.16432481516077702
+ 0.27261129235074755
+ 0.04403306910198879
+ 0.7584300781625023</code></pre>
 </div>
 </div>
 <div id="6" class="cell" data-execution_count="1">
@@ -548,22 +548,22 @@ Quantum Object Evo.:   type=Operator()   dims=([2, 2, 2, 2, 2, 2, 2, 2], [2, 2, 
 <pre><code>
 Quantum Object:   type=Ket()   dims=([2, 2, 2, 2, 2, 2, 2, 2], [1])   size=(256,)
 256-element SparseArrays.SparseVector{ComplexF64, Int64} with 128 stored entries:
-  [1  ]  =  7.63011e-5+0.0im
-  [4  ]  =  -0.000375043+0.0im
-  [6  ]  =  0.000130004+0.0im
-  [7  ]  =  -6.02771e-5+0.0im
-  [10 ]  =  -0.00480465+0.0im
-  [11 ]  =  0.00179295+0.0im
-  [13 ]  =  -0.00576996+0.0im
+  [1  ]  =  0.00436017+0.0im
+  [4  ]  =  -0.0129542+0.0im
+  [6  ]  =  0.000722899+0.0im
+  [7  ]  =  -0.000512991+0.0im
+  [10 ]  =  -0.00240253+0.0im
+  [11 ]  =  0.00147166+0.0im
+  [13 ]  =  -0.0320502+0.0im
          ⋮
-  [241]  =  0.00227116+0.0im
-  [244]  =  -0.0111763+0.0im
-  [246]  =  0.00383001+0.0im
-  [247]  =  -0.00176399+0.0im
-  [250]  =  -0.144953+0.0im
-  [251]  =  0.054092+0.0im
-  [253]  =  -0.174077+0.0im
-  [256]  =  0.877988+0.0im</code></pre>
+  [241]  =  0.0374764+0.0im
+  [244]  =  -0.111345+0.0im
+  [246]  =  0.00615657+0.0im
+  [247]  =  -0.00435655+0.0im
+  [250]  =  -0.0207482+0.0im
+  [251]  =  0.0127055+0.0im
+  [253]  =  -0.276941+0.0im
+  [256]  =  0.823137+0.0im</code></pre>
 </div>
 </div>
 <p>We can see that the truthful ground state we are preparing is indeed very complex.</p>
@@ -609,18 +609,18 @@ Quantum Object:   type=Ket()   dims=([2, 2, 2, 2, 2, 2, 2, 2], [1])   size=(256,
 <span id="cb14-7"><a href="#cb14-7" aria-label="7"></a><span class="cf">end</span>;</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <div class="ansi-escaped-output">
-<pre><span class="ansi-green-fg">[sesolve]   2%|▌                          |  ETA: 0:03:13 ( 1.95  s/it)</span>
-<span class="ansi-green-fg">[sesolve] 100%|███████████████████████████| Time: 0:00:04 (39.94 ms/it)</span>
+<pre><span class="ansi-green-fg">[sesolve]   2%|▌                          |  ETA: 0:03:01 ( 1.82  s/it)</span>
+<span class="ansi-green-fg">[sesolve] 100%|███████████████████████████| Time: 0:00:03 (37.36 ms/it)</span>
 
-<span class="ansi-green-fg">[sesolve] 100%|███████████████████████████| Time: 0:00:00 (65.09 μs/it)</span>
+<span class="ansi-green-fg">[sesolve] 100%|███████████████████████████| Time: 0:00:00 (64.18 μs/it)</span>
 
-<span class="ansi-green-fg">[sesolve] 100%|███████████████████████████| Time: 0:00:00 (64.30 μs/it)</span>
+<span class="ansi-green-fg">[sesolve] 100%|███████████████████████████| Time: 0:00:00 (64.82 μs/it)</span>
 
-<span class="ansi-green-fg">[sesolve] 100%|███████████████████████████| Time: 0:00:00 (65.15 μs/it)</span>
+<span class="ansi-green-fg">[sesolve] 100%|███████████████████████████| Time: 0:00:00 (63.64 μs/it)</span>
 
 <span class="ansi-green-fg">[sesolve] 100%|███████████████████████████| Time: 0:00:00 ( 0.11 ms/it)</span>
 
-<span class="ansi-green-fg">[sesolve] 100%|███████████████████████████| Time: 0:00:00 ( 0.12 ms/it)</span>
+<span class="ansi-green-fg">[sesolve] 100%|███████████████████████████| Time: 0:00:00 ( 0.16 ms/it)</span>
 </pre>
 </div>
 </div>
@@ -667,7 +667,7 @@ Current admin team:
 
 Package information:
 ====================================
-Julia              Ver. 1.13.4
+Julia              Ver. 1.13.5
 QuantumToolbox     Ver. 0.47.3
 SciMLOperators     Ver. 1.30.5
 LinearSolve        Ver. 3.87.0

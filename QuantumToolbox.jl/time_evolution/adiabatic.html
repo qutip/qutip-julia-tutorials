@@ -86,9 +86,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="../../site_libs/quarto-html/quarto-syntax-highlighting-c2b08e7e9e4d0725d7c99c9a799ba6e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-f645dd4bb43a68eb5cd59295c94a1e63.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../../site_libs/bootstrap/bootstrap-dark-684b55b15fcd35dd8b70c8c774e60041.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../../site_libs/bootstrap/bootstrap-f645dd4bb43a68eb5cd59295c94a1e63.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-ab81fecfc7817c119c507ff68e3ba469.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-dark-26e4dca74c7755319f65535eebaa45e3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../../site_libs/bootstrap/bootstrap-ab81fecfc7817c119c507ff68e3ba469.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -447,13 +447,13 @@ window.Quarto = {
 <span id="cb2-4"><a href="#cb2-4" aria-label="4"></a>gs <span class="op">=</span> <span class="fu">rand</span>(N<span class="op">-</span><span class="fl">1</span>) <span class="co"># use rand function for the random interaction strengths</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-display" data-execution_count="1">
 <pre><code>7-element Vector{Float64}:
- 0.6777456919044987
- 0.21164348454237625
- 0.8408580735158905
- 0.16432481516077702
- 0.27261129235074755
- 0.04403306910198879
- 0.7584300781625023</code></pre>
+ 0.11926221872672826
+ 0.8460561015771852
+ 0.6220482714336671
+ 0.8863691126953821
+ 0.2805971113936474
+ 0.7399150468391089
+ 0.1786123080741624</code></pre>
 </div>
 </div>
 <div id="6" class="cell" data-execution_count="1">
@@ -548,22 +548,22 @@ Quantum Object Evo.:   type=Operator()   dims=([2, 2, 2, 2, 2, 2, 2, 2], [2, 2, 
 <pre><code>
 Quantum Object:   type=Ket()   dims=([2, 2, 2, 2, 2, 2, 2, 2], [1])   size=(256,)
 256-element SparseArrays.SparseVector{ComplexF64, Int64} with 128 stored entries:
-  [1  ]  =  0.00436017+0.0im
-  [4  ]  =  -0.0129542+0.0im
-  [6  ]  =  0.000722899+0.0im
-  [7  ]  =  -0.000512991+0.0im
-  [10 ]  =  -0.00240253+0.0im
-  [11 ]  =  0.00147166+0.0im
-  [13 ]  =  -0.0320502+0.0im
+  [1  ]  =  0.000514357+0.0im
+  [4  ]  =  -0.00445662+0.0im
+  [6  ]  =  0.00315082+0.0im
+  [7  ]  =  -0.000784767+0.0im
+  [10 ]  =  -0.00670728+0.0im
+  [11 ]  =  0.00123382+0.0im
+  [13 ]  =  -0.0019538+0.0im
          ⋮
-  [241]  =  0.0374764+0.0im
-  [244]  =  -0.111345+0.0im
-  [246]  =  0.00615657+0.0im
-  [247]  =  -0.00435655+0.0im
-  [250]  =  -0.0207482+0.0im
-  [251]  =  0.0127055+0.0im
-  [253]  =  -0.276941+0.0im
-  [256]  =  0.823137+0.0im</code></pre>
+  [241]  =  0.0153878+0.0im
+  [244]  =  -0.136833+0.0im
+  [246]  =  0.092126+0.0im
+  [247]  =  -0.0220679+0.0im
+  [250]  =  -0.23704+0.0im
+  [251]  =  0.043197+0.0im
+  [253]  =  -0.0692496+0.0im
+  [256]  =  0.697113+0.0im</code></pre>
 </div>
 </div>
 <p>We can see that the truthful ground state we are preparing is indeed very complex.</p>
@@ -609,14 +609,14 @@ Quantum Object:   type=Ket()   dims=([2, 2, 2, 2, 2, 2, 2, 2], [1])   size=(256,
 <span id="cb14-7"><a href="#cb14-7" aria-label="7"></a><span class="cf">end</span>;</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <div class="ansi-escaped-output">
-<pre><span class="ansi-green-fg">[sesolve]   2%|▌                          |  ETA: 0:03:01 ( 1.82  s/it)</span>
-<span class="ansi-green-fg">[sesolve] 100%|███████████████████████████| Time: 0:00:03 (37.36 ms/it)</span>
+<pre><span class="ansi-green-fg">[sesolve]   2%|▌                          |  ETA: 0:02:36 ( 1.57  s/it)</span>
+<span class="ansi-green-fg">[sesolve] 100%|███████████████████████████| Time: 0:00:03 (32.27 ms/it)</span>
 
-<span class="ansi-green-fg">[sesolve] 100%|███████████████████████████| Time: 0:00:00 (64.18 μs/it)</span>
+<span class="ansi-green-fg">[sesolve] 100%|███████████████████████████| Time: 0:00:00 (67.81 μs/it)</span>
 
-<span class="ansi-green-fg">[sesolve] 100%|███████████████████████████| Time: 0:00:00 (64.82 μs/it)</span>
+<span class="ansi-green-fg">[sesolve] 100%|███████████████████████████| Time: 0:00:00 (66.54 μs/it)</span>
 
-<span class="ansi-green-fg">[sesolve] 100%|███████████████████████████| Time: 0:00:00 (63.64 μs/it)</span>
+<span class="ansi-green-fg">[sesolve] 100%|███████████████████████████| Time: 0:00:00 (66.50 μs/it)</span>
 
 <span class="ansi-green-fg">[sesolve] 100%|███████████████████████████| Time: 0:00:00 ( 0.11 ms/it)</span>
 
@@ -676,11 +676,11 @@ OrdinaryDiffEqCore Ver. 4.14.1
 System information:
 ====================================
 OS       : Linux (x86_64-linux-gnu)
-CPU      : 4 × AMD EPYC 9V74 80-Core Processor
-Memory   : 15.608 GB
+CPU      : 4 × Intel(R) Xeon(R) 6973P-C
+Memory   : 15.607 GB
 WORD_SIZE: 64
 LIBM     : libopenlibm
-LLVM     : libLLVM-20.1.8 (ORCJIT, znver4)
+LLVM     : libLLVM-20.1.8 (ORCJIT, graniterapids)
 BLAS     : libopenblas64_.so (ilp64)
 Threads  : 4 (on 4 virtual cores)
 
